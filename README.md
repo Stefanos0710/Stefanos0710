@@ -7,7 +7,7 @@
 ### 🌌 About Me
 
 Hey, I'm **Stefanos**, a 15-year-old developer from **Munich, Germany**, originally born in **Greece**.  
-I'm passionate about **Python development**, creative problem-solving and exploring the worlds of **Machine Learning**, **AI**, and modern software engineering.
+I'm passionate about **Artificial Intelligence (AI), Machine Learning (ML), Python development, and hardware engineering**. I enjoy building intelligent systems, developing innovative software, designing hardware-based solutions, and tackling challenging problems through creative thinking and modern engineering.
 
 ---
 
@@ -22,20 +22,30 @@ Here are the main technologies and tools I work with:
 ### Hackatime
 ![Hackatime Stats](https://github-readme-stats.hackclub.dev/api/wakatime?username=17904&api_domain=hackatime.hackclub.com&custom_title=Hackatime+Stats&layout=compact&cache_seconds=0&langs_count=8&theme=shadow_blue)
 
+
 ---
 
 ### Competitions & Achievements
 
-- **Moonshot – Hack Club** – *1st Place*  
-  Winner of the international Hack Club hackathon Moonshot in Orlando, Florida
+#### Jugend forscht
 
-- **Jugend forscht 2024** – *1st Place*  
-  Project: **Autonomous Tile Grouting Robot (Fugenreiniger)**  
-  Designed and built a robotic system for automated tile grouting with software-controlled precision.
+ - **2026 · 1st Place – Bavarian State Competition (Computer Science)**  
+The highest level achievable in my age group.  
+Project: **SignAI** – AI-based system for real-time sign language ↔ audio translation.
 
-- **Jugend forscht 2025/2026** – *1st and 2nd Place*  
-  Project: **SignAI**  
-  AI-based system for real-time sign language ↔ audio translation.
+ - **2025 · 2nd Place**  
+Project: **SignAI** – first version of the AI-based sign language translation system.
+
+ - **2024 · 1st Place**  
+Project: **Autonomous Tile Grouting Robot (Fugenreiniger)** – a robotic system for automated tile grouting with software-controlled precision.
+
+#### Hack Club
+
+ - **Fallout · Shenzhen, China (2026)**  
+Successful participant in Hack Club's one-week hardware hackathon in Shenzhen, the hardware capital of the world.
+
+ - **Moonshot · Orlando, Florida · 1st Place**  
+Winner of the international Hack Club hackathon Moonshot.
 
 ---
 
