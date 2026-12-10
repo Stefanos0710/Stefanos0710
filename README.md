@@ -47,6 +47,11 @@ Successful participant in Hack Club's one-week hardware hackathon in Shenzhen, t
  - **Moonshot · Orlando, Florida · 1st Place**  
 Winner of the international Hack Club hackathon Moonshot.
 
+#### hackaTUM
+
+ - **2026 · TUM Campus Garching**  
+Participant in hackaTUM, a weekend hackathon with over 800 participants.
+
 ---
 
 [![Profile Views](https://komarev.com/ghpvc/?username=Stefanos0710&color=blue)](https://github.com/Stefanos0710)
