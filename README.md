@@ -47,6 +47,12 @@ Successful participant in Hack Club's one-week hardware hackathon in Shenzhen, t
  - **Moonshot · Orlando, Florida · 1st Place**  
 Winner of the international Hack Club hackathon Moonshot.
 
+#### CSEE x OpenAI Hackathon
+
+ - **2026 · Munich**  
+Participant in "Make it exist", the CSEE x OpenAI hackathon (11–13 December).  
+Project: **[makeitexist-reonic](https://github.com/Stefanos0710/makeitexist-reonic)** – a tool that turns on-site photos, voice notes and location data into a checklist solar installers can complete on their phone.
+
 #### hackaTUM
 
  - **2026 · TUM Campus Garching**  
